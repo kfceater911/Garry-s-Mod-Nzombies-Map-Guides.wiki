@@ -1,0 +1,1 @@
+Welcome to the Garry-s-Mod-Nzombies-Map-Guides wiki! Here you can find map guides for gmod Nzombies maps. These guides will contain locations of Wall-Buys, Perk Machines, Mystery Boxes, Easter Eggs, Shootables, Buildables, etc. If you want to add a guide for either someones map or your own map, you can make your own page guide and  
